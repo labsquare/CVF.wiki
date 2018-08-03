@@ -6,9 +6,12 @@ meta:                                    # on peut mettre plein de metadatas cle
         - name: "ann1"
           description : "ann 1 description"
           visible: false
+          index: 2                       # Pour mettre dans un ordre précis 
+
         - name: "ann2"
           description : "ann 2 description"
           visible: true
+          index: 5
 
           
     sample_fields:

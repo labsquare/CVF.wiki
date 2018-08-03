@@ -1,5 +1,4 @@
 ```yaml
-
 meta:                                    # on peut mettre plein de metadatas clef / valeur
     created: "2012-04-21T18:25:43-05:00"  # Date au format iso 8601
     caller: "haplotypecaller"             # clef / valeur metadata
@@ -10,6 +9,19 @@ meta:                                    # on peut mettre plein de metadatas cle
         - name: "ann2"
           description : "ann 2 description"
           visible: true
+
+          
+    sample_fields:
+        - name: "GT"
+          description : "genotype"
+        - name: "Af"
+          description : "allele frequency of samples"
+          
+    samples:
+        - Maman
+        - Papa
+        - Fiston
+
    
     sets:                                # Listes des sets de variants
         - name: denovo                    # Nom du set
@@ -58,4 +70,21 @@ variants :
       ann3:                       # Commentaire par champs
         value: "ann3"
         comment: "commentaire"
+        
+    # Samples 
+      samples : 
+        - name: "Maman"
+          gt: "0/1"
+          af: 324
+          dp: 24
+        - name: "Papa"
+          gt: "0/1"
+          af: 324
+          dp: 24
+        - name: "Fiston"
+          gt: "0/1"
+          af: 324
+          dp: 24    
+    
+    
 ```

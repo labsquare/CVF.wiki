@@ -12,13 +12,12 @@ meta:                                    # on peut mettre plein de metadatas cle
           description : "ann 2 description"
           visible: true
           index: 5
-
-          
-    sample_fields:
-        - name: "GT"
-          description : "genotype"
-        - name: "Af"
-          description : "allele frequency of samples"
+       
+          samples:
+             - name: "GT"
+               description : "genotype"
+             - name: "Af"
+               description : "allele frequency of samples"
           
     samples:
         - Maman
